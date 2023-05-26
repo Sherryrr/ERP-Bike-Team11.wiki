@@ -10,7 +10,6 @@ Ameer Moavia FA20-BSE-107
 
 **ASSIGNMENT NO 1**
 
-To design the sprints based on the functional requirements available in the project documentation, I will assume the use of Jira as the project management tool and GitHub as the version control system. Here is a suggested approach for designing the sprints and integrating them with the project code:
 
 1. Set Up the Project:
    - Create a new project in Jira and set the starting date to January 15, 2023, and the ending date to May 07, 2023.
